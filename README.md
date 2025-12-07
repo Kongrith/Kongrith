@@ -11,7 +11,7 @@ Extended Conditions Using Simheuristic Approach_", 2018.
 
 👯 Get married with `Miss. Apiwattanaree Sangkum`.
 
-⚡ Working currently as AI Solution at Winnergy Medical Public Company Limited.
+⚡ Working currently as AI Solution Manager at Winnergy Medical Public Company Limited.
 
 🖥️ Self-taught in AI technology relating to deep learning, reinforcement learning in the Energy Industry.
 

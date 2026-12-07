@@ -2,13 +2,13 @@
 
 **I'm Kongrith Komasatid**. You can call me ✨ _Cartoon_ ✨.
 
-💼 Currently working as **Business Solution Manager** at **UTEL**.
+💼 Currently working as **Business Solution Manager** at **UTEL**, focusing on **AI & Data Platform Business** and **Data Center** solutions.
 
 🧠 Passionate about turning AI and data into real business solutions, with a background in deep learning and reinforcement learning for the energy industry.
 
 ### 🎓 Education
 
-- 📚 **Ph.D. (Artificial Intelligence for Business Analytics)**: currently pursuing my second doctorate.
+- 📚 **Ph.D. (Artificial Intelligence for Business Analytics) @ KMITL** (2024–present): currently pursuing my second doctorate.
 - 🎓 **D.Eng. @ KMITL** (2018): Dissertation: _"Generation Expansion Planning Under Extended Conditions Using Simheuristic Approach"_
 - 🎓 **M.Eng. @ Chula** (2012): Thesis: _"Long-term Thailand Electrical Energy Consumption Forecasting with an Artificial Neural Network Approach"_
 

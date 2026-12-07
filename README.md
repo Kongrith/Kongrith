@@ -1,34 +1,38 @@
-## Hi there 👋👋
+## Hi there 👋
 
-**I'm Kongrith Komasatid**. You can call me ✨ _Cartoon_ ✨. Let me introduce my personality as below;
+**I'm Kongrith Komasatid**. You can call me ✨ _Cartoon_ ✨.
 
-🎓 under studying second Doctor of Philosophy (Artificial Intelligence for Business Analytics)
+💼 Currently working as **Business Solution Manager** at **UTEL**.
 
-🎓 Graduated a M.Eng @Chula where I studied the 🎯 Master thesis, namely "_Long-term Thailand Electrical Energy Consumption Forecasting with an Artificial Neural Network Approach_", 2012.
+🧠 Passionate about turning AI and data into real business solutions, with a background in deep learning and reinforcement learning for the energy industry.
 
-🎓 Graduated a D.Eng @KMITL where I studied the 🎯 doctoral thesis, namely "_Generation Expansion Planning Under
-Extended Conditions Using Simheuristic Approach_", 2018.
+### 🎓 Education
 
-👯 Get married with `Miss. Apiwattanaree Sangkum`.
+- 📚 **Ph.D. (Artificial Intelligence for Business Analytics)**: currently pursuing my second doctorate.
+- 🎓 **D.Eng. @ KMITL** (2018): Dissertation: _"Generation Expansion Planning Under Extended Conditions Using Simheuristic Approach"_
+- 🎓 **M.Eng. @ Chula** (2012): Thesis: _"Long-term Thailand Electrical Energy Consumption Forecasting with an Artificial Neural Network Approach"_
 
-⚡ Working currently as AI Solution Manager at Winnergy Medical Public Company Limited.
+### 💼 Experience
 
-🖥️ Self-taught in AI technology relating to deep learning, reinforcement learning in the Energy Industry.
+- ⚡ **Business Solution Manager** @ UTEL (current)
+- 🚀 **AI & Innovation Team Lead** @ Fusion Advantech
+- 🏥 **AI Solution Manager** @ Winnergy Medical Public Company Limited
 
-Apart from tech-coding, I am also range from guitar hero, 😉 RTS gamer, 😄 Cat-Lover. 
-👋 Nice to meet you all. 🔭 Travel below to know more... and 💬 [Ask me about something](https://kongrith.github.io/)...
+### 🏆 Achievements
 
+- 🥈 Silver honor, Super AI Engineer Season 1 @ AIAT
+- 🐣 Cadet @ 42 Bangkok
 
-#### Coding Achievement:
-- 🥈 Silver honor of Super AI engineer Season 1 @AIAT.
-- Cadet @ 42 Bangkok.
+### 🛠️ Tech
 
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
+### 🙂 Beyond Code
 
-## AI
-![https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/AI-Tensorflow-red)
+🎸 Guitar lover · 🎮 RTS gamer · 🐱 Cat lover · 👯 Married to `Miss Apiwattanaree Sangkum`
 
+👋 Nice to meet you all! 🔭 Want to know more? 💬 [Ask me about something](https://kongrith.github.io/)
 
+---
 
-
-![Cartoon's GitHub stats](https://github-readme-stats.vercel.app/api?username=kongrith)
+![Cartoon's GitHub stats](https://github-readme-stats.vercel.app/api?username=kongrith&show_icons=true)
